@@ -1,6 +1,6 @@
 # Weekly progress tracker
 
-**Status:** not started. Mark a week complete only after its required evidence has been recorded and linked. Mark a module complete only after passing its assessment. Use the buffer weeks to close gaps; do not count reserved time as completed study by default.
+**Status:** M01 / Week 01 in progress. Mark a week complete only after its required evidence has been recorded and linked. Mark a module complete only after passing its assessment. Use the buffer weeks to close gaps; do not count reserved time as completed study by default.
 
 - Completed modules: 0 / 12
 - Completed learning weeks: 0 / 48
@@ -12,7 +12,7 @@
 
 ### M01 — Computer Science & ARM64
 
-- [ ] Week 01 — Representação de inteiros, complemento de dois, bits, endianness, complexidade; setup e diagnóstico | Evidence link: pending
+- [ ] Week 01 — Representação de inteiros, complemento de dois, bits, endianness, complexidade; setup e diagnóstico | [Lab instructions](https://github.com/marcusgrussner/arm64-playground/blob/main/labs/week-01/README.md) | Evidence link: pending
 - [ ] Week 02 — ARM64/AArch64: registradores, instruções, branch, chamadas, stack e alinhamento | Evidence link: pending
 - [ ] Week 03 — Hierarquia de memória, localidade, cache, layout de structs e custo algorítmico | Evidence link: pending
 - [ ] Week 04 — Algoritmos e estruturas: busca, hash, heap, amortização; síntese | Evidence link: pending
@@ -126,4 +126,4 @@
 
 | Date | Module / week | Outcome | Evidence | Next action |
 | --- | --- | --- | --- | --- |
-| Pending | Week 01 | Not started | — | Capture baseline and environment |
+| 2026-12-17 | M01 / Week 01 | Started; scaffold validated | [Lab instructions](https://github.com/marcusgrussner/arm64-playground/blob/main/labs/week-01/README.md); student evidence pending | Complete diagnostic and implement exercises |
