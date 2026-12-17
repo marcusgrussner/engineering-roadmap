@@ -10,7 +10,7 @@ This is a self-directed learning program, not an accredited qualification. The g
 
 | Module | Focus | Weeks | Planned repository |
 | --- | --- | --- | --- |
-| M01 | Computer Science & ARM64 | 01–04 | `arm64-playground` |
+| M01 | Computer Science & ARM64 | 01–04 | [arm64-playground](https://github.com/marcusgrussner/arm64-playground) |
 | M02 | Darwin & XNU | 05–08 | `darwin-experiments` |
 | M03 | Swift Internals | 09–12 | `swift-internals` |
 | M04 | Memory Management | 14–17 | `memory-lab` |
@@ -44,7 +44,7 @@ Seven hours per week, with practical experimentation prioritized. Each module be
 
 ## Current status
 
-The roadmap is initialized. All study weeks are planned and not yet completed. Projects listed above are intended deliverables, not claims that the repositories already exist.
+M01 / Week 01 is in progress. The [ARM64 Playground](https://github.com/marcusgrussner/arm64-playground) starter repository is initialized; the student diagnostic and exercise evidence are pending. No study week has been marked complete. Other repositories listed above remain planned deliverables.
 
 Start at Week 01 in the [curriculum](docs/curriculum.md#m01--computer-science--arm64), document the initial environment and baseline, and update [progress](PROGRESS.md) only after the evidence is recorded.
 
